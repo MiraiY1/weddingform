@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulir Data Pernikahan - Tab 4</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Pengaturan Undangan</h2>
+
+    <!-- Musik Backsound -->
+    <div class="table-section">
+        <h3>Musik Backsound</h3>
+        <div class="form-group full-width">
+            <label for="backsoundUrl">Link YouTube Musik:</label>
+            <input type="url" id="backsoundUrl" placeholder="Contoh: https://www.youtube.com/watch?v=XXXXX">
+        </div>
+    </div>
+
+    <!-- Switch Rows -->
+    <div class="table-section switch-row">
+        <span class="label-text">RSVP</span>
+        <label class="switch">
+            <input type="checkbox" id="rsvpToggle">
+            <span class="slider round"></span>
+        </label>
+    </div>
+
+    <div class="table-section switch-row">
+        <span class="label-text">Friend Wish</span>
+        <label class="switch">
+            <input type="checkbox" id="wishToggle">
+            <span class="slider round"></span>
+        </label>
+    </div>
+
+    <div class="table-section switch-row">
+        <span class="label-text">Love Story</span>
+        <label class="switch">
+            <input type="checkbox" id="storyToggle">
+            <span class="slider round"></span>
+        </label>
+    </div>
+    <div id="storyEditorBox" style="display:none; margin-top:10px;">
+        <div id="storyEditor" contenteditable="true" class="editor"></div>
+        <div class="toolbar">
+            <button type="button" onclick="execCmd('bold')"><b>B</b></button>
+            <button type="button" onclick="execCmd('italic')"><i>I</i></button>
+            <button type="button" onclick="execCmd('underline')"><u>U</u></button>
+        </div>
+    </div>
+
+    <div class="table-section switch-row">
+        <span class="label-text">Wedding Gift</span>
+        <label class="switch">
+            <input type="checkbox" id="giftToggle">
+            <span class="slider round"></span>
+        </label>
+    </div>
+    <div id="giftBox" style="display:none; margin-top:10px;">
+        <button type="button" id="addRekeningBtn">+ Tambah Rekening</button>
+        <div id="rekeningList"></div>
+    </div>
+
+    <button type="button" id="finishBtn">Selesai</button>
+</div>
+
+<script src="tab4.js"></script>
+</body>
+</html>

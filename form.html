@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulir Data Pernikahan - Tab 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Formulir Data Pernikahan</h2>
+
+    <!-- Nama Pasangan -->
+    <div class="table-section">
+        <h3>Nama Pasangan</h3>
+        <div class="form-group">
+            <label for="nama_pasangan">Nama Pasangan:</label>
+            <input type="text" id="nama_pasangan" name="nama_pasangan" placeholder="Contoh: Azriel & Salsa" required>
+        </div>
+    </div>
+
+    <!-- Detail Mempelai Pria -->
+    <div class="table-section">
+        <h3>Detail Mempelai Pria</h3>
+        <div class="form-group">
+            <label for="nama_pria">Nama Lengkap:</label>
+            <input type="text" id="nama_pria" name="nama_pria" placeholder="Masukkan nama lengkap" required>
+        </div>
+        <div class="form-group">
+            <label for="panggilan_pria">Nama Panggilan:</label>
+            <input type="text" id="panggilan_pria" name="panggilan_pria" placeholder="Contoh: Azriel" required>
+        </div>
+        <div class="form-group">
+            <label for="lahir_pria">Tanggal Lahir / Kota:</label>
+            <input type="text" id="lahir_pria" name="lahir_pria" placeholder="Contoh: 1 Januari 1995 / Jakarta" required>
+        </div>
+        <div class="form-group">
+            <label for="ortu_pria">Putra dari (nama orang tua):</label>
+            <input type="text" id="ortu_pria" name="ortu_pria" placeholder="Contoh: Bapak X & Ibu Y" required>
+        </div>
+    </div>
+
+    <!-- Detail Mempelai Wanita -->
+    <div class="table-section">
+        <h3>Detail Mempelai Wanita</h3>
+        <div class="form-group">
+            <label for="nama_wanita">Nama Lengkap:</label>
+            <input type="text" id="nama_wanita" name="nama_wanita" placeholder="Masukkan nama lengkap" required>
+        </div>
+        <div class="form-group">
+            <label for="panggilan_wanita">Nama Panggilan:</label>
+            <input type="text" id="panggilan_wanita" name="panggilan_wanita" placeholder="Contoh: Salsa" required>
+        </div>
+        <div class="form-group">
+            <label for="lahir_wanita">Tanggal Lahir / Kota:</label>
+            <input type="text" id="lahir_wanita" name="lahir_wanita" placeholder="Contoh: 5 Februari 1996 / Bandung" required>
+        </div>
+        <div class="form-group">
+            <label for="ortu_wanita">Putri dari (nama orang tua):</label>
+            <input type="text" id="ortu_wanita" name="ortu_wanita" placeholder="Contoh: Bapak A & Ibu B" required>
+        </div>
+    </div>
+
+    <button type="button" id="nextBtn">Next</button>
+</div>
+
+<script src="form.js"></script>
+</body>
+</html>

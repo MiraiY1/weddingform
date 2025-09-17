@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan Azriel & Sabila</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Undangan Pernikahan</h1>
+    <h2>Azriel & Sabila</h2>
+    <p>17 September 2025</p>
+  </header>
+
+  <!-- Countdown -->
+  <section class="countdown">
+    <h3>Menuju Hari Bahagia:</h3>
+    <div id="timer"></div>
+  </section>
+
+  <!-- Detail Acara -->
+  <section class="detail">
+    <h3>Detail Acara</h3>
+    <p>📍 Lokasi: Gedung Serbaguna, Jakarta</p>
+    <p>⏰ Waktu: 10.00 WIB</p>
+    <a href="https://maps.google.com" target="_blank">📌 Lihat di Google Maps</a>
+  </section>
+
+  <!-- Galeri Foto -->
+  <section class="galeri">
+    <h3>Galeri</h3>
+    <img src="foto1.jpg" alt="Foto Azriel & Sabila">
+    <img src="foto2.jpg" alt="Foto Prewedding">
+  </section>
+
+  <!-- Musik -->
+  <section class="musik">
+    <h3>Musik</h3>
+    <audio controls autoplay loop>
+      <source src="musik.mp3" type="audio/mpeg">
+      Browser kamu tidak mendukung audio.
+    </audio>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Dengan penuh kebahagiaan, kami mengundang Anda</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
